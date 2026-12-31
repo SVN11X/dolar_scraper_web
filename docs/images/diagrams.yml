@@ -1,0 +1,23 @@
+# The content of each image. The style and the icons live in SVN11X/standards. Never edit an SVG by hand.
+# From a clone of standards: python scripts/diagrams.py build --folder ../dolar_scraper_web/docs/images
+
+diagrams:
+  capture-page:
+    format: capture
+    file: page
+    date: 2026-12-30
+    title: {es: "¿Qué muestra la página?", en: "What does the page show?"}
+    alt:
+      es: "Una tarjeta con el precio del dólar en pesos chilenos y la fecha y hora de la última actualización."
+      en: "A card with the price of the dollar in Chilean pesos and the date and time of the last update."
+
+  how-it-works:
+    format: steps
+    title: {es: "¿De dónde sale el precio?", en: "Where does the price come from?"}
+    alt:
+      es: "Un programa de Python pide el valor a mindicador.cl, GitHub guarda el archivo y la página lo muestra."
+      en: "A Python program asks mindicador.cl for the value, GitHub saves the file and the page shows it."
+    cards:
+      - {brand: python, es: ["Python", "pide el valor"], en: ["Python", "asks the value"]}
+      - {brand: github, es: ["GitHub", "guarda el archivo"], en: ["GitHub", "saves the file"]}
+      - {role: ok, icon: web, es: ["Página", "muestra el precio"], en: ["Page", "shows the price"]}
